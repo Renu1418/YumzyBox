@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>menu</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+    
+    <!-- Navigation bar -->
+     <nav class="container">
+        <p class="logo">YumzyBox</p>
+
+        <div class="allbtn">
+          <a href="index.html"> <button class="btn" id="home">Home</button></a>
+          <a href="menu.html"> <button class="btn" id="menu">Menu</button></a>
+          <a href="order.html"> <button class="btn" id="order">Order</button></a>
+          <a href="contact.html"> <button class="btn" id="contact">Contact</button></a>
+        </div>
+
+        <div class="userdata">
+          <a href="cart.html"> <button class="user" id="cart">🛒</button></a>
+          <a href="signup.html" id="signup-link" > <button class="user" id="signup">signup</button></a>
+        </div>
+     </nav>
+
+    <div class="menu-inside-main">
+        <div class="sticky-filter-wrapper">
+        <div class="category-filter-bar">
+            <button class="filter-btn" data-category="indian">Indian</button>
+            <button class="filter-btn" data-category="korean">Korean</button>
+            <button class="filter-btn" data-category="italian">Italian</button>
+            <button class="filter-btn" data-category="chinese">Chinese</button>
+            <button class="filter-btn" data-category="desserts">Desserts</button>
+            <button class="filter-btn" data-category="beverages">Beverages</button>
+            </div>
+        
+        <hr class="section-divider">
+        </div>
+
+      <!-- indian is here -->
+       <div class="menu-store">
+        <h2 class="menu-category-title" id="indian">
+            <span class="icon">🍳</span> Indian
+        </h2>
+
+        <div class="menu-items-grid" id="indian-menu-list">
+            </div>
+
+        <hr class="section-divider">
+
+         <!-- chinese is here -->
+        
+        <h2 class="menu-category-title" id="chinese">
+            <span class="icon">🍳</span> Chinese
+        </h2>
+        
+        <div class="menu-items-grid" id="chinese-menu-list"></div>
+
+        <hr class="section-divider">
+
+         <!-- Korean is here -->
+        
+        <h2 class="menu-category-title" id="korean">
+            <span class="icon">🍳</span> Korean
+        </h2>
+        
+        <div class="menu-items-grid" id="Korean-menu-list"> </div>
+
+        <hr class="section-divider">
+
+        <!-- Italian is here -->
+
+        <h2 class="menu-category-title" id="italian">
+            <span class="icon">🍳</span> Italian
+        </h2>
+        
+        <div class="menu-items-grid" id="Italian-menu-list"> </div>
+        
+        <hr class="section-divider">
+
+        
+         <!-- Dessert is here -->
+
+        <h2 class="menu-category-title" id="desserts">
+            <span class="icon">🍳</span> Desserts
+        </h2>
+        
+        <div class="menu-items-grid" id="Dessert-menu-list"> </div>
+        
+
+        <hr class="section-divider">
+        
+         <!-- Beverages is here -->
+
+        <h2 class="menu-category-title" id="beverages">
+            <span class="icon">🍳</span> Beverages
+        </h2>
+        
+        <div class="menu-items-grid" id="Beverages-menu-list"> </div>
+        
+          </div>
+
+          
+        
+        <script src="menu.js"></script>
+        <script src="script.js"></script>
+    </div>
+</section>
+</body>
+</html>

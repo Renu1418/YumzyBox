@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add to cart</title>
+    <link rel="stylesheet" href="menu.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- Navigation bar -->
+     <nav class="container">
+        <p class="logo">YumzyBox</p>
+
+        <div class="allbtn">
+          <a href="index.html"> <button class="btn" id="home">Home</button></a>
+          <a href="menu.html"> <button class="btn" id="menu">Menu</button></a>
+          <a href="order.html"> <button class="btn" id="order">Order</button></a>
+          <a href="contact.html"> <button class="btn" id="contact">Contact</button></a>
+        </div>
+
+        <div class="userdata">
+          <a href="cart.html"> <button class="user" id="cart">🛒</button></a>
+          <a href="signup.html" id="signup-link" > <button class="user" id="signup">signup</button></a>
+        </div>
+        
+     </nav>
+
+
+     <div class="cart-inside-main">
+        <h2>🛍️ Your Shopping Cart</h2>
+        
+        <div id="cart-items-container">
+            </div>
+
+        <div class="cart-summary">
+            <span>Subtotal:</span>
+            <span id="cart-total-price">₹0</span>
+        </div>
+        
+        <button id="checkout-btn">Proceed to Order</button>
+        <p style="text-align: center; margin-top: 10px; font-size: 0.9em; color: #666;">(Delivery charges and taxes will be added at checkout)</p>
+    </div>
+      
+    <script src="cart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

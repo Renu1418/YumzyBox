@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+    <!-- Navigation bar -->
+     <nav class="container">
+        <p class="logo">YumzyBox</p>
+
+        <div class="allbtn">
+          <a href="index.html"> <button class="btn" id="home">Home</button></a>
+          <a href="menu.html"> <button class="btn" id="menu">Menu</button></a>
+          <a href="order.html"> <button class="btn" id="order">Order</button></a>
+          <a href="contact.html"> <button class="btn" id="contact">Contact</button></a>
+        </div>
+
+        <div class="userdata">
+          <a href="cart.html"> <button class="user" id="cart">🛒</button></a>
+          <a href="signup.html" id="signup-link" > <button class="user" id="signup">signup</button></a>
+        </div>
+     </nav>
+      
+
+    
+    
+    
+     <section class="contact-section">
+
+    <div class="contact-info-area">
+        <h2 class="section-title">Get in Touch</h2>
+        <p class="contact-description">Tell us how we can help you. We'll get back to you as soon as possible!</p>
+        
+        <div class="contact-details">
+            <p class="contact-item">
+                <span>📍 Address: 123 Food Street, Delicious City, 400001</span>
+            </p>
+            <p class="contact-item">
+                <span>📞 Phone: +91 98765 43210</span>
+            </p>
+            <p class="contact-item">
+                <span>✉️ Email: support@YumzyBox.com</span>
+            </p>
+        </div>
+        
+    </div>
+    
+    <div class="contact-form-area">
+        <form class="contact-form" action="#" method="POST">
+            
+            <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject">
+            </div>
+            
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            
+            <button type="submit" class="submit-button">Send Message</button>
+        </form>
+    </div>
+ <script src="script.js"></script>
+</section>
+</body>
+</html>
